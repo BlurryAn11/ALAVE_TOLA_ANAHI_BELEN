@@ -1,0 +1,51 @@
+<!DOCTYPE html> <!-- Indica que el documento es HTML5 -->
+
+<html lang="en"> <!-- Inicio del documento HTML. "lang" indica el idioma -->
+<head>
+    <meta charset="UTF-8"> <!-- Codificación de caracteres (UTF-8 permite ñ, tildes, etc.) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace que la página se vea bien en móviles -->
+    <title>Formulario Mascota</title> <!-- Título que aparece en la pestaña del navegador -->
+</head>
+
+<body> <!-- Inicio del contenido visible -->
+
+    <h2>Plantilla 1: Formulario simple (POST)</h2> <!-- Subtítulo del formulario -->
+
+    <!-- Formulario para registrar datos de una mascota -->
+    <!-- action="/submit_mascota" indica la URL donde se enviarán los datos -->
+    <!-- method="post" indica que los datos se enviarán usando el método POST -->
+    <form action="/submit_mascota" method="post">
+
+        <!-- Campo de texto para el nombre de la mascota (obligatorio) -->
+        <label for="nombre">Nombre mascota:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <br>
+
+        <!-- Campo numérico para la edad de la mascota (obligatorio, mínimo 0) -->
+        <label for="edad">Edad (años):</label>
+        <input type="number" id="edad" name="edad" min="0" step="1" required>
+        <br>
+
+        <!-- Campo de texto para la raza de la mascota -->
+        <label for="raza">Raza:</label>
+        <input type="text" id="raza" name="raza">
+        <br>
+
+        <!-- Campo de texto para el color de la mascota -->
+        <label for="color">Color:</label>
+        <input type="text" id="color" name="color">
+        <br>
+
+        <!-- Campo numérico para el peso de la mascota (puede tener decimales) -->
+        <label for="peso">Peso (kg):</label>
+        <input type="number" id="peso" name="peso" min="0" step="0.01">
+        <br>
+
+        <!-- Botón para enviar el formulario -->
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</body> <!-- Fin del contenido visible -->
+
+</html> <!-- Fin del documento HTML -->

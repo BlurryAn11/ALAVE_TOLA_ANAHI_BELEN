@@ -1,0 +1,49 @@
+<!DOCTYPE html> <!-- Indica que el documento es HTML5 -->
+
+<html lang="en"> <!-- Inicio del documento HTML. "lang" indica el idioma (en este caso inglés) -->
+<head>
+    <meta charset="UTF-8"> <!-- Codificación de caracteres (UTF-8 permite ñ, tildes, etc.) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ajusta la página para móviles -->
+    <title>Registro de Persona</title> <!-- Título que aparece en la pestaña del navegador -->
+</head>
+
+<body> <!-- Aquí empieza el contenido visible -->
+
+    <h2>Registro de Persona</h2> <!-- Subtítulo de la página -->
+
+    <!-- Formulario para ingresar datos de una persona -->
+    <form>
+        <!-- Campo de texto para el nombre -->
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre">
+        <br><br>
+
+        <!-- Campo de texto para los apellidos -->
+        <label for="apellidos">Apellidos:</label>
+        <input type="text" id="apellidos" name="apellidos">
+        <br><br>
+
+        <!-- Campo numérico para la edad -->
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad">
+        <br><br>
+
+        <!-- Opciones de género usando radio buttons -->
+        <label>Género:</label>
+        <input type="radio" id="masculino" name="genero" value="Masculino">
+        <label for="masculino">Masculino</label>
+
+        <input type="radio" id="femenino" name="genero" value="Femenino">
+        <label for="femenino">Femenino</label>
+
+        <input type="radio" id="otro" name="genero" value="Otro">
+        <label for="otro">Otro</label>
+        <br><br>
+
+        <!-- Botón para enviar el formulario -->
+        <button type="submit">Registrar</button>
+    </form>
+
+</body> <!-- Fin del contenido visible -->
+
+</html> <!-- Fin del documento HTML -->
